@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #885f46;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 100vh;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 15px 5%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.name h3 {
+    color: #ffd5bc;
+    font-size: clamp(20px, 4vw, 25px);
+    font-weight: bold;
+}
+
+.links ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.links ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.links ul li a:hover {
+    color: #ffd5bc;
+}
+
+#course,
+#feature {
+    background-color: rgba(115, 90, 69, 0.85);
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h2,
+h3 {
+    margin-bottom: 20px;
+    color: #ffd5bc;
+}
+
+p {
+    font-size: clamp(16px, 3vw, 20px);
+    margin-bottom: 15px;
+}
+
+#formSubmit .container {
+    background-color: #735a45;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 95%;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.form {
+    margin-bottom: 20px;
+}
+
+.form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #f7e7dc;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.Add_course,
+.Send {
+    width: 100%;
+    background-color: #ffffff;
+    color: #735a45;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.Add_course:hover,
+.Send:hover {
+    background-color: #a68968;
+    color: #ffffff;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    color: #333;
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 500px;
+}
+
+th {
+    background-color: #a68968;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+}
+
+tbody tr:hover {
+    background-color: #f7e7dc;
+}
+
+#formSubmit .container h2 {
+    color: #f7e7dc;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #f7e7dc;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .links ul {
+        justify-content: center;
+        gap: 10px;
+    }
+    #formSubmit .container {
+        width: 90%;
+        padding: 20px;
+    }
+    th,
+    td {
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+}

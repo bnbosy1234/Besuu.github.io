@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./master.css" />
+    <title>Add Courses</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="name">
+                <h3>Personal Courses Organizer</h3>
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./My_Course.html">My Courses</a></li>
+                    <li><a href="./Add_courses.html">Add Course</a></li>
+                    <li><a href="./Contact.html">Contact US</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="formSubmit">
+            <div class="container">
+                <h2>Add a New Course</h2>
+                <form>
+                    <div class="form">
+                        <label for="courseName">Course Name</label>
+                        <input type="text" id="courseName" placeholder="Enter Course Name..." required>
+                    </div>
+
+                    <div class="form">
+                        <label for="instructorName">Instructor Name</label>
+                        <input type="text" id="instructorName" placeholder="Enter Instructor Name...." required>
+                    </div>
+
+                    <div class="form">
+                        <label for="creditHours">Credit Hours</label>
+                        <input type="number" id="creditHours" placeholder="Enter a Number..." required>
+                    </div>
+
+
+
+                    <div class="form">
+                        <label for="day">Day</label>
+                        <input type="text" id="day" placeholder="Enter the Day..." required>
+                    </div>
+
+
+
+
+                    <div class="form">
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" rows="4" placeholder="Enter your notes..."></textarea>
+                    </div>
+                    <button type="submit" class="Add_course">Add Course</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
